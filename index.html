@@ -126,7 +126,8 @@
             <h2 class="text-lg font-semibold mb-3">Admin paneel</h2>
 
             <p class="text-xs text-slate-500 mb-2">
-                NB! Admin paneel on TAHTLIKULT halvasti kaitstud. Õpilaste ülesanne on see turvalisemaks teha.
+    Ligipääs admin-paneelile on lubatud ainult volitatud kasutajatele.
+
             </p>
 
             <div class="overflow-x-auto">
@@ -136,12 +137,15 @@
                             <th class="border px-2 py-1 text-left">Kasutaja</th>
                             <th class="border px-2 py-1 text-left">E-mail</th>
                             <th class="border px-2 py-1 text-left">Roll</th>
-                            <th class="border px-2 py-1 text-left">Parool (PLAINTEXT!)</th>
+                            <th class="border px-2 py-1 text-left">Staatus</th>
+
                         </tr>
                     </thead>
                     <tbody>
                         <tr v-for="user in users" :key="user.username">
-                            <td class="border px-2 py-1">{{ user.username }}</td>
+
+                            <td class="border px-2 py-1 text-gray-400 italic">••••••••</td>
+
                             <td class="border px-2 py-1">{{ user.email }}</td>
                             <td class="border px-2 py-1">{{ user.role }}</td>
                             <td class="border px-2 py-1 text-red-600 font-mono">{{ user.password }}</td>
